@@ -78,6 +78,11 @@ button { border: 0; background: none; cursor: pointer; }
 .pill:hover { background: var(--red-2); }
 
 @media (max-height: 40rem) { :root { --counter: 69svh; } }
+/* Phones: sit the bar just above the footer, so the hint never runs into it on short screens. */
+@media (max-width: 59.99rem) {
+  .till { top: auto; bottom: calc(max(1rem, env(safe-area-inset-bottom)) + 3.25rem); translate: -50% 0; }
+}
+@media (max-width: 22rem) { .foot { gap: 0 1rem; } }
 @media (min-width: 60rem) {
   .rule { max-width: none; }
   .says { left: 52%; right: auto; top: auto; width: 27rem; bottom: 52svh; }
